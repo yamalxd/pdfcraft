@@ -504,7 +504,7 @@
       "bronzeWax": "古铜赤金",
       "enableDoubleKey": "启用證書双钥锁 (256位强加密)",
       "decryptPasswordHelp": "设置解密所持密碼 (PFX 解密密钥)",
-      "passwordPlaceholder": "默認密碼: pdfcraft",
+      "passwordPlaceholder": "請輸入加密密碼",
       "sealCoordinates": "数字證書盖印坐标: X: {x}px, Y: {y}px",
       "clickToReposition": "在白纸处点击以重定位印章"
     },
@@ -2573,6 +2573,9 @@
       "fontSize": "字體大小",
       "margin": "邊距",
       "color": "顏色",
+      "firstNumberedPage": "從第幾頁開始編頁碼",
+      "firstNumberedPageHint": "之前的頁面不印頁碼，也不計入總頁數",
+      "pageNotNumbered": "此頁不印頁碼",
       "skipFirstPage": "跳過首頁（封面）",
       "preview": "預覽",
       "pageOf": "第 {current} 頁，共 {total} 頁",

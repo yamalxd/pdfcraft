@@ -504,7 +504,7 @@
       "bronzeWax": "Bronzo cremisi antico",
       "enableDoubleKey": "Abilita crittografia certificato a doppia chiave (Blocco sicuro a 256 bit)",
       "decryptPasswordHelp": "Imposta password della chiave di decrittografia PFX",
-      "passwordPlaceholder": "Password predefinita: pdfcraft",
+      "passwordPlaceholder": "Inserisci la password di crittografia",
       "sealCoordinates": "Coordinate del sigillo: X: {x}px, Y: {y}px",
       "clickToReposition": "Clicca in un punto qualsiasi per riposizionare il sigillo in ceralacca"
     },
@@ -2537,6 +2537,9 @@
       "fontSize": "Dimensione carattere",
       "margin": "Margine",
       "color": "Colore",
+      "firstNumberedPage": "Prima pagina numerata",
+      "firstNumberedPageHint": "Le pagine precedenti non vengono numerate né conteggiate nel totale",
+      "pageNotNumbered": "Questa pagina non verrà numerata",
       "skipFirstPage": "Salta la prima pagina (copertina)",
       "preview": "Anteprima",
       "pageOf": "Pagina {current} di {total}",

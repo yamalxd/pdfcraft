@@ -504,7 +504,7 @@
       "bronzeWax": "Bronz stacojiu antic",
       "enableDoubleKey": "Activați criptarea cu cheie dublă a certificatului (Blocare puternică pe 256 de biți)",
       "decryptPasswordHelp": "Setați parola cheii de decriptare PFX",
-      "passwordPlaceholder": "Parola implicită: pdfcraft",
+      "passwordPlaceholder": "Introduceți parola de criptare",
       "sealCoordinates": "Coordonate sigiliu: X: {x}px, Y: {y}px",
       "clickToReposition": "Faceți clic oriunde pentru a repoziționa sigiliul de ceară"
     },
@@ -2537,6 +2537,9 @@
       "fontSize": "Dimensiune font",
       "margin": "Marja",
       "color": "Culoare",
+      "firstNumberedPage": "Prima pagină numerotată",
+      "firstNumberedPageHint": "Paginile anterioare nu sunt numerotate și nu sunt incluse în total",
+      "pageNotNumbered": "Această pagină nu va fi numerotată",
       "skipFirstPage": "Omite prima pagină (copertă)",
       "preview": "Previzualizare",
       "pageOf": "Pagina {current} din {total}",

@@ -504,7 +504,7 @@
       "bronzeWax": "Perunggu Merah Kuno",
       "enableDoubleKey": "Aktifkan Dekripsi Kunci Ganda Sertifikat (Kunci Kuat 256-bit)",
       "decryptPasswordHelp": "Atur Kata Sandi Kunci Dekripsi PFX",
-      "passwordPlaceholder": "Kata sandi bawaan: pdfcraft",
+      "passwordPlaceholder": "Masukkan kata sandi enkripsi",
       "sealCoordinates": "Koordinat Segel: X: {x}px, Y: {y}px",
       "clickToReposition": "Klik di mana saja untuk memindahkan posisi segel lilin"
     },
@@ -2537,6 +2537,9 @@
       "fontSize": "Ukuran Font",
       "margin": "Batas",
       "color": "Warna",
+      "firstNumberedPage": "Halaman pertama yang diberi nomor",
+      "firstNumberedPageHint": "Halaman sebelumnya tidak diberi nomor dan tidak dihitung dalam total",
+      "pageNotNumbered": "Halaman ini tidak akan diberi nomor",
       "skipFirstPage": "Lewati halaman pertama (halaman sampul)",
       "preview": "Pratinjau",
       "pageOf": "Halaman {saat ini} dari {total}",

@@ -504,7 +504,7 @@
       "bronzeWax": "Antique Crimson Bronze",
       "enableDoubleKey": "Enable Certificate Double-Key Encryption (256-bit Strong Lock)",
       "decryptPasswordHelp": "Set PFX Decryption Key Password",
-      "passwordPlaceholder": "Default password: pdfcraft",
+      "passwordPlaceholder": "הזן סיסמת הצפנה",
       "sealCoordinates": "Seal Coordinates: X: {x}px, Y: {y}px",
       "clickToReposition": "Click anywhere to reposition the wax seal"
     },
@@ -2567,6 +2567,9 @@
       "fontSize": "Font Size",
       "margin": "Margin",
       "color": "Color",
+      "firstNumberedPage": "העמוד הממוספר הראשון",
+      "firstNumberedPageHint": "עמודים קודמים אינם ממוספרים ואינם נכללים בסך הכול",
+      "pageNotNumbered": "עמוד זה לא ימוספר",
       "skipFirstPage": "Skip first page (cover page)",
       "preview": "Preview",
       "pageOf": "Page {current} of {total}",

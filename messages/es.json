@@ -504,7 +504,7 @@
       "bronzeWax": "Bronce carmesí antiguo",
       "enableDoubleKey": "Habilitar cifrado de doble clave de certificado (Bloqueo fuerte de 256 bits)",
       "decryptPasswordHelp": "Establecer contraseña de clave de descifrado PFX",
-      "passwordPlaceholder": "Contraseña predeterminada: pdfcraft",
+      "passwordPlaceholder": "Ingrese la contraseña de cifrado",
       "sealCoordinates": "Coordenadas del sello: X: {x}px, Y: {y}px",
       "clickToReposition": "Haga clic en cualquier lugar para reposicionar el sello de lacre"
     },
@@ -2586,6 +2586,9 @@
       "fontSize": "Tamaño de fuente",
       "margin": "Margen",
       "color": "Color",
+      "firstNumberedPage": "Primera página numerada",
+      "firstNumberedPageHint": "Las páginas anteriores no se numeran ni se cuentan en el total",
+      "pageNotNumbered": "Esta página no se numerará",
       "skipFirstPage": "Omitir primera página (portada)",
       "preview": "Vista previa",
       "pageOf": "Página {current} de {total}",

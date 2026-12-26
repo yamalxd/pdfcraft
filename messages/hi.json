@@ -534,7 +534,7 @@
       "bronzeWax": "प्राचीन क्रिमसन ब्रॉन्ज़",
       "enableDoubleKey": "सर्टिफिकेट डबल-की एन्क्रिप्शन सक्षम करें (256-बिट मजबूत लॉक)",
       "decryptPasswordHelp": "PFX डिक्रिप्शन की पासवर्ड सेट करें",
-      "passwordPlaceholder": "डिफ़ॉल्ट पासवर्ड: pdfcraft",
+      "passwordPlaceholder": "एन्क्रिप्शन पासवर्ड दर्ज करें",
       "sealCoordinates": "सील निर्देशांक: X: {x}px, Y: {y}px",
       "clickToReposition": "मोम की मुहर का स्थान बदलने के लिए कहीं भी क्लिक करें"
     },
@@ -2575,6 +2575,9 @@
       "fontSize": "फ़ॉन्ट का आकार",
       "margin": "मार्जिन",
       "color": "रंग",
+      "firstNumberedPage": "पहला क्रमांकित पृष्ठ",
+      "firstNumberedPageHint": "इससे पहले के पृष्ठों पर संख्या नहीं होगी और वे कुल में नहीं गिने जाएँगे",
+      "pageNotNumbered": "इस पृष्ठ पर संख्या नहीं होगी",
       "skipFirstPage": "पहला पृष्ठ छोड़ें (कवर पृष्ठ)",
       "preview": "पूर्वावलोकन",
       "pageOf": "पृष्ठ {current} / {total}",
